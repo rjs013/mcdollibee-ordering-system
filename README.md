@@ -14,5 +14,5 @@ Long lines at fast-food counters waste customers' time, and manual order-taking 
 3. **Staff dashboard:** Staff view incoming orders, update their status and manage menu items.
 
 ## Team
-- Member 1 Name
-- Member 2 Name
+- Busayong, Ferdinand Philip Julius M.
+- Ramos, Jan Shele C.
